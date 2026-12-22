@@ -1,0 +1,3 @@
+"""AgentGate — local-first guardrail and regression gate for AI agents."""
+
+__version__ = "0.1.0"
